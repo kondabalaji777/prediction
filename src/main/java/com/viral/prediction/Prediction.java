@@ -15,20 +15,47 @@ public class Prediction {
     private String region;
     private String result;
 
-    public Long getId() { return id; }
+    public Long getId() {
+        return id;
+    }
 
-    public String getPlatform() { return platform; }
-    public void setPlatform(String platform) { this.platform = platform; }
+    public String getPlatform() {
+        return platform;
+    }
 
-    public String getHashtag() { return hashtag; }
-    public void setHashtag(String hashtag) { this.hashtag = hashtag; }
+    public void setPlatform(String platform) {
+        this.platform = platform;
+    }
 
-    public String getContentType() { return contentType; }
-    public void setContentType(String contentType) { this.contentType = contentType; }
+    public String getHashtag() {
+        return hashtag;
+    }
 
-    public String getRegion() { return region; }
-    public void setRegion(String region) { this.region = region; }
+    public void setHashtag(String hashtag) {
+        this.hashtag = hashtag;
+    }
 
-    public String getResult() { return result; }
-    public void setResult(String result) { this.result = result; }
+    public String getContentType() {
+        return contentType;
+    }
+
+    public void setContentType(String contentType) {
+        this.contentType = contentType;
+    }
+
+    public String getRegion() {
+        return region;
+    }
+
+    public void setRegion(String region) {
+        this.region = region;
+    }
+
+    public String getResult() {
+        return result;
+    }
+
+    public void setResult(String result) {
+        this.result = result;
+    }
 }
